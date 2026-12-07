@@ -17,6 +17,8 @@ Processing runs on your computer. Camera frames are not sent to a hosted inferen
 Use Python 3.11 or later. Install a CPU-only build of PyTorch first, then the remaining dependencies. The [PyTorch installer](https://pytorch.org/get-started/locally/) has current instructions for other systems and for a compatible NVIDIA CUDA build.
 
 ```sh
+git clone https://github.com/aaronjohnstonepa-oss/robot-perception-feed.git
+cd robot-perception-feed
 python3 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install 'torch==2.15.0+cpu' --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
